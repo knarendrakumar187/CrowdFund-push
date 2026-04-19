@@ -26,7 +26,7 @@ CrowdFund is a Kickstarter-clone platform that allows creators to post their ide
 ## ⚙️ Local Installation
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/sathvikkotra/fundforge.git
+git clone https://github.com/knarendrakumar187/CrowdFund-push
 cd fundforge
 ```
 
